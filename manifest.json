@@ -1,12 +1,11 @@
 {
   "v": 1,
-  "updated": 1796760295,
+  "updated": 1796760767,
   "builds": {
     "cb1dc405": {
       "created": 1796757200,
-      "revoked": true,
-      "note": "demo_app keyless v1",
-      "reason": "撤销功能验证"
+      "revoked": false,
+      "note": "demo_app keyless v1"
     }
   },
   "policy": {
