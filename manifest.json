@@ -1,11 +1,11 @@
 {
   "v": 1,
-  "updated": 1796760767,
+  "updated": 1796761093,
   "builds": {
     "cb1dc405": {
       "created": 1796757200,
       "revoked": false,
-      "note": "demo_app keyless v1"
+      "note": "cache-probe-df682841"
     }
   },
   "policy": {
