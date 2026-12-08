@@ -1,0 +1,6 @@
+{
+  "alg": "ed25519",
+  "kid": "2026-12",
+  "key": "",
+  "note": "placeholder — Worker 目前不签响应，这里留空"
+}
